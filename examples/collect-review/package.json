@@ -1,0 +1,10 @@
+{
+  "name": "dispatch-collect-review",
+  "private": true,
+  "scripts": {
+    "test": "node --test check.cjs"
+  },
+  "dependencies": {
+    "ethers": "6.17.0"
+  }
+}
